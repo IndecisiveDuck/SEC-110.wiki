@@ -1,0 +1,2 @@
+# SEC-110 wiki
+This is a test GitHub Wiki page for the Champlain College course SEC-110. Here you will find my notes from the lecture videos, online resources, labs, and other Champlain College materials. There may also be completed deliverables from labs and assignments. However, I highly recommend that you do not copy anything from this wiki as it would be considered plagiarism. This can be a resource that you can use to support you but not to complete your work for you.
