@@ -8,6 +8,11 @@ Methods:
 Specific Attack:
 
 reference [CrowdStrike](https://www.crowdstrike.com/en-us/blog/bears-midst-intrusion-democratic-national-committee/)
+reference [DDos Attack](https://www.justice.gov/archives/opa/page/file/1098481/dl?inline=)
+
+Technique:
+
+referance [Logon Installation Scripts](https://www.cisa.gov/eviction-strategies-tool/info-attack/T1037)
 
 ## Sources
 [Who Is FANCY BEAR (ATP28)? - CrowdStrike](https://www.crowdstrike.com/en-us/blog/who-is-fancy-bear/)
