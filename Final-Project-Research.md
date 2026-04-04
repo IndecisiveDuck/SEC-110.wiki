@@ -5,6 +5,10 @@ Methods:
 * Phishing Attacks
 * Malware Payloads
 
+Specific Attack:
+
+reference [CrowdStrike](https://www.crowdstrike.com/en-us/blog/bears-midst-intrusion-democratic-national-committee/)
+
 ## Sources
 [Who Is FANCY BEAR (ATP28)? - CrowdStrike](https://www.crowdstrike.com/en-us/blog/who-is-fancy-bear/)
 
