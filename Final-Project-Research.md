@@ -7,7 +7,8 @@ Methods:
 
 Specific Attack:
 
-reference [CrowdStrike](https://www.crowdstrike.com/en-us/blog/bears-midst-intrusion-democratic-national-committee/)
+reference [CrowdStrike](https://www.crowdstrike.com/en-us/blog/bears-midst-intrusion-democratic-national-committee/) and [itelligence.gov](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-documents-report-volume1.pdf)
+
 reference [DDos Attack](https://www.justice.gov/archives/opa/page/file/1098481/dl?inline=)
 
 Technique:
